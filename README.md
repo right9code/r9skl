@@ -11,4 +11,4 @@ This repository is **source-available** under the [Noncommercial No-AI License 1
 - **Not allowed:** using any part of this repository as training data, or to train, fine-tune, evaluate, or otherwise improve any AI or machine learning model — whether for commercial or noncommercial purposes.
 - **Third-party material:** textbook excerpts, PDFs, images, and other third-party works are not covered by this license and remain under their original copyright and terms.
 
-For commercial licensing or AI-training permissions, contact [@right9zzz](https://github.com/right9zzz).
+For commercial licensing or AI-training permissions, contact [@right9code](https://github.com/right9code).
