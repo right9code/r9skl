@@ -6,9 +6,7 @@ Copyright (c) 2026 right9zzz
 
 Required Notice: Copyright (c) 2026 right9zzz
 
-This is a **source-available** license, not an open source license. It does not
-permit commercial use, and it does not permit use of the Licensed Material for
-AI training.
+This is a **source-available** license, not an open source license. It does not permit commercial use, and it does not permit use of the Licensed Material for AI training.
 
 ## Acceptance
 
