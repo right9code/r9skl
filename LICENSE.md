@@ -1,4 +1,4 @@
-# Noncommercial No-AI License 1.0 (NCNA-1.0)
+·# Noncommercial No-AI License 1.0 (NCNA-1.0)
 
 SPDX-License-Identifier: LicenseRef-Noncommercial-NoAI-1.0
 
